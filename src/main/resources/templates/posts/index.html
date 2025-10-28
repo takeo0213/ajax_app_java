@@ -8,7 +8,7 @@
 </head>
 <body>
   <h1>AjaxApp</h1>
-  <form th:action="@{/post}" method="post" th:object="${postForm}" id="form">
+  <form th:action="@{/posts}" method="post" th:object="${postForm}" id="form">
     <input type="text" th:field="*{content}">
     <input type="submit" value="投稿する" id="submit">
   </form>
